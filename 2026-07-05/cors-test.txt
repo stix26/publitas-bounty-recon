@@ -1,0 +1,6 @@
+--- Origin: evil.com @ https://www.publitas.com ---
+access-control-allow-origin: https://www.publitas.com
+--- Origin: evil.com @ https://app.publitas.com ---
+--- Origin: evil.com @ https://api.publitas.com ---
+access-control-allow-origin: *
+access-control-request-method: GET,OPTIONS

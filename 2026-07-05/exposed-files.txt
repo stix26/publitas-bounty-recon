@@ -1,0 +1,22 @@
+--- GET publitas.com/.env ---
+HTTP 403 | Size: 0
+--- GET publitas.com/.git/config ---
+HTTP 403 | Size: 0
+--- GET publitas.com/dump.sql ---
+HTTP 403 | Size: 0
+--- GET publitas.com/admin ---
+HTTP 301 | Size: 0
+--- GET publitas.com/api ---
+HTTP 301 | Size: 0
+--- GET publitas.com/backup ---
+HTTP 301 | Size: 0
+--- GET publitas.com/wp-admin ---
+HTTP 403 | Size: 0
+--- GET publitas.com/config.php ---
+HTTP 404 | Size: 0
+--- GET publitas.com/sitemap.xml ---
+HTTP 404 | Size: 0
+--- GET publitas.com/robots.txt ---
+HTTP 200 | Size: 0
+--- GET publitas.com/crossdomain.xml ---
+HTTP 301 | Size: 0

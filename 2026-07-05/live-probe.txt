@@ -1,0 +1,20 @@
+--- group-130.custom-domain.publitas.com ---
+HTTP 000 | IP: 52.85.12.65 | Time: 0.352735s
+--- group-76512.custom-domain.publitas.com ---
+HTTP 000 | IP: 3.167.163.14 | Time: 0.307038s
+--- group-76549.custom-domain.publitas.com ---
+HTTP 000 | IP: 18.154.185.63 | Time: 0.234289s
+--- group-87502.custom-domain.publitas.com ---
+HTTP 000 | IP: 3.169.149.90 | Time: 0.393568s
+--- group-91089.custom-domain.publitas.com ---
+HTTP 000 | IP: 108.159.227.124 | Time: 0.190705s
+--- group-93835.custom-domain.publitas.com ---
+HTTP 000 | IP: 3.167.152.30 | Time: 0.213156s
+--- group-98384.custom-domain.publitas.com ---
+HTTP 000 | IP: 108.156.107.78 | Time: 0.262184s
+--- group-26777.custom-domain.publitas.com ---
+HTTP 000 | IP: 52.85.12.65 | Time: 0.241015s
+--- group-84244.custom-domain.publitas.com ---
+HTTP 000 | IP: 3.168.51.27 | Time: 0.221512s
+--- group-95230.custom-domain.publitas.com ---
+HTTP 000 | IP: 18.160.225.106 | Time: 0.181472s
